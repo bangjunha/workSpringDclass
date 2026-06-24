@@ -1,0 +1,23 @@
+{{>layouts/header}}
+
+<h1> 게시글 목록 </h1>
+
+{{#listItem}}
+<table class="table">
+    <thead>
+    <tr>
+        <th scope="col">번호</th>
+        <th scope="col">제목</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>{{id}}</td>
+        <td><a href="/articles/{{id}}">{{title}}</a></td>
+    </tr>
+    </tbody>
+</table>
+{{/listItem}}
+
+{{>layouts/footer}}
+
